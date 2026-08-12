@@ -40,16 +40,3 @@ src/com/airtribe/ridewise/
 docs/ (Requirements.md, Class_Model.md, SOLID_Reflection.md, Object_Relationships.md)
 ```
 
----
-
-## 🚀 Quick Start (Compile & Run)
-
-### Compile
-```bash
-javac -d bin -sourcepath src src/com/airtribe/ridewise/Main.java
-```
-
-### Run
-```bash
-java -cp bin com.airtribe.ridewise.Main
-```
